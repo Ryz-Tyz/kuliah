@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portofolio Wiratama Winasis, mahasiswa D4 Teknik Informatika PENS."
+    />
+    <title>
+      Politeknik Elektronika Negeri Surabaya | Electronic Engineering
+      Politechnic of Surabaya
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="tugas.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand navbar-light site-nav $blue-600"
+      aria-label="Navigasi utama"
+    >
+      <div class="container nav-container">
+        <a class="navbar-brand brand-mark" href="#home">
+          <img
+            src="data:image/jpeg;base64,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"
+          alt="logo"
+          width="42"
+          height="42"
+        />
+        <span style="font-size: x-large"
+          >Politeknik Elektronika Negeri Surabaya</span
+        >
+      </a>
+      <ul class="navbar-nav nav-links">
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: large" href="#about"
+            >Tentang</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: large" href="#skills"
+            >Program Studi</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: large" href="#projects"
+            >Galeri</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: large" href="#footer"
+            >Kontak</a
+          >
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 hero-copy">
+            <h1>Politeknik Elektronika Negeri Surabaya</h1>
+            <p class="eyebrow">Visi</p>
+            <p class="hero-lead">
+              Menjadi pusat unggulan pendidikan teknologi rekayasa di bidang
+              emerging technology dalam skala nasional maupun internasional
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <figure class="profile-frame mb-0">
+              <img
+                class="profile-photo"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_3BSq4-WRb9XoPsg0lKfnJZcHzvbDqGvYehcPhrT7ow&s=10"
+                alt="Foto Wiratama Winasis"
+              />
+              <figcaption class="profile-caption">
+                <span>Mahasiswa</span>
+                <strong>D4 Teknik Informatika | PENS</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-4">
+            <p class="eyebrow">01 / Tentang</p>
+            <h2>Tentang PENS</h2>
+            <figure class="profile-frame mb-0">
+              <img
+                class="profile-photo"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXCwWlYF2nScVbKD0JQYLAMS7UX1WFnaFskm-6g2QFhA&s=10"
+                alt="Foto dulu"
+              />
+              <figcaption class="profile-caption">
+                <strong>Sejarah PENS</strong>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-7 offset-lg-1 about-copy">
+            <p class="section-intro" style="text-align: justify">
+              Politeknik Elektronika Negeri Surabaya (PENS) merupakan
+              perguruan tinggi vokasi negeri terkemuka di Indonesia yang
+              secara khusus berfokus pada bidang teknologi, rekayasa, dan
+              teknologi masa depan (emerging technology). Kampus ini resmi
+              berdiri pada tahun 1988 berkat kerja sama strategis antara
+              Pemerintah Indonesia dan Japan International Cooperation Agency
+              (JICA). Meskipun pada awalnya tumbuh dan bernaung di bawah
+              bendera Institut Teknologi Sepuluh Nopember (ITS) dengan sebutan
+              PENS-ITS, institusi ini akhirnya resmi memisahkan diri dan
+              berdiri mandiri sebagai Politeknik Negeri sejak tahun 2012.<br /><br />
+              Sebagai episentrum inovasi, PENS Surabaya dikenal luas lewat
+              keunggulan sistem pendidikannya yang menitikberatkan pada
+              pembelajaran berbasis laboratorium dan praktik mendalam
+              (hands-on skills). Fleksibilitas pendidikannya terwujud dalam
+              empat departemen utama—Teknik Elektro, Teknik Informatika dan
+              Komputer, Teknik Mekanika Energi, serta Teknologi Multimedia
+              Kreatif—yang menyediakan jenjang Diploma 3 (D3), Sarjana Terapan
+              (D4), hingga program Pascasarjana Terapan (S2 dan S3). Ditunjang
+              oleh laboratorium berstandar internasional dan reputasi
+              mentereng di bidang robotika, kampus berakreditasi "Unggul" ini
+              sukses melahirkan lulusan profesional yang adaptif dan siap
+              bersaing di sektor industri global.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space skills-section" id="skills">
+      <div class="container">
+        <div
+          class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3"
+        >
+          <div>
+            <p class="eyebrow">02 / Program Studi</p>
+            <h2>Program Studi.</h2>
+          </div>
+        </div>
+        <div class="row g-3 mt-3">
+          <div class="table-responsive mb-4">
+            <table class="table table-striped table-bordered">
+              <thead
+                class="table-dark"
+                style="background-color: var(--pens-blue)"
+              >
+                <tr>
+                  <th>No</th>
+                  <th>Departemen di PENS</th>
+                  <th>Nama Program Studi</th>
+                  <th>Jenjang</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Departemen Teknik Informatika dan Komputer</td>
+                  <td>Teknik Informatika</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Departemen Teknik Informatika dan Komputer</td>
+                  <td>Teknik Komputer</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Departemen Teknik Informatika dan Komputer</td>
+                  <td>Sains Data Terapan</td>
+                  <td>D4 / Sarjana Terapan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-responsive mb-4">
+            <table class="table table-hover">
+              <thead class="table-primary">
+                <tr>
+                  <th>No</th>
+                  <th>Departemen di PENS</th>
+                  <th>Nama Program Studi</th>
+                  <th>Jenjang</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Departemen Teknik Elektro</td>
+                  <td>Teknik Elektronika</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Departemen Teknik Elektro</td>
+                  <td>Teknik Telekomunikasi</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Departemen Teknik Elektro</td>
+                  <td>Teknik Elektro Industri</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Departemen Teknik Mekanika Energi</td>
+                  <td>Teknik Mekatronika</td>
+                  <td>D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Departemen Teknik Mekanika Energi</td>
+                  <td>Sistem Pembangkit Energi</td>
+                  <td>D4 / Sarjana Terapan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-responsive mb-4">
+            <table class="table table-bordered">
+              <thead class="table-danger">
+                <tr>
+                  <th>No</th>
+                  <th>Departemen di PENS</th>
+                  <th>Nama Program Studi</th>
+                  <th>Jenjang</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Departemen Teknologi Multimedia Kreatif</td>
+                  <td>Teknologi Game</td>
+                  <td>D4 / Sarjana Terapan</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Departemen Teknologi Multimedia Kreatif</td>
+                  <td>Teknologi Multimedia Broadcasting</td>
+                  <td>D3 & D4 / Sarjana Terapan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="projects">
+      <div class="container">
+        <div
+          class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3"
+        >
+          <div>
+            <p class="eyebrow">03 / Galeri</p>
+            <h2>Galeri PENS.</h2>
+          </div>
+          <p class="section-note mb-1">Berbagai Foto Fasilitas PENS</p>
+        </div>
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-6">
+            <article class="card project-card h-100">
+              <img
+                class="project-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZNVE6UFaO1pTSXbJ7jGLPmy38L0sdOUhFXSV5z8ZJew&s=10"
+                alt="laboratorium pens"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Laboratorium</h3>
+                <p class="card-text">
+                  Berbagai laboratorium untuk menunjang kegiatan mahasiswa di
+                  Politeknik Elektronika Negeri Surabaya.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-6">
+            <article class="card project-card h-100">
+              <img
+                class="project-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkJaXoB51gSx9Nbs2y953L4LTeVE6rysCWuvb6Epjtw&s=10"
+                alt="kelas pens"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Kelas</h3>
+                <p class="card-text">
+                  Kelas yang dalam keadaan baik agar mahasiswa merasa nyaman
+                  dalam belajar.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-6">
+            <article class="card project-card h-100">
+              <img
+                class="project-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgneipkn_dg8rW95WZGzNcIwslT5i60mwNzGd3VSheVQ&s=10"
+                alt="lapamgan basket"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Lapangan Basket</h3>
+                <p class="card-text">
+                  Lapangan Basket yang dapat digunakan oleh mahasiswa.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-6">
+            <article class="card project-card h-100">
+              <img
+                class="project-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-bf5CNstNINwtqc1xlxYr1Q_VNhFEYNBH5kwj4qlngQ&s=10"
+                alt="lapamgan merah"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Lapangan Merah</h3>
+                <p class="card-text">
+                  Lapangan Merah yang dapat digunakan untuk berbagai acara
+                  outdoor.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-6">
+            <article class="card project-card h-100">
+              <img
+                class="project-image"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAOuegLjfRiPYXLbYUT4GYaLJn1iATclEwQse660jrjw&s=10"
+                alt="auditorium"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Auditorium</h3>
+                <p class="card-text">
+                  Auditorium yang dapat digunakan untuk berbagai acara indoor.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER DENGAN BERBAGAI INFORMASI -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5>Tentang PENS</h5>
+          <p>Politeknik Elektronika Negeri Surabaya (PENS) adalah perguruan tinggi vokasi unggulan di Indonesia yang berfokus pada teknologi dan <em>emerging technology</em>.</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Kontak & Lokasi</h5>
+          <p>
+            Jl. Raya ITS, Keputih, Kec. Sukolilo<br>
+            Kota Surabaya, Jawa Timur 60111<br>
+            Telepon: +62 31 594 7280<br>
+            Email: pens@pens.ac.id
+          </p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Media Sosial Resmi</h5>
+          <ul>
+            <li><a href="" target="_blank">Instagram (@pens.official)</a></li>
+            <li><a href="" target="_blank">YouTube PENS Official</a></li>
+            <li><a href="" target="_blank">LinkedIn PENS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wiratama Winasis - D4 Teknik Informatika PENS.</span>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>

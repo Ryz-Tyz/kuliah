@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydroVegan - Smart Hydroponic Solutions - Owned by Wiratama</title>
+    <style>
+        
+        :root {
+            --hijau-hsl: hsl(134, 61%, 41%);
+            --hijau-gelap-hsl: hsl(134, 61%, 25%);
+            --bg-light-hsl: hsl(120, 20%, 97%);
+
+            --text-gelap-hex: #222222;
+            --card-bg-hex: #ffffff;
+            --natural-hex: #81c784;
+
+            --shadow-rgb: rgba(0, 0, 0, 0.08);
+            --border-rgb: rgb(200, 230, 201);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: white;
+            color: var(--text-gelap-hex);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--card-bg-hex);
+            box-shadow: 0 2px 10px var(--shadow-rgb);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--hijau-hsl);
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-gelap-hex);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--hijau-hsl);
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: var(--hijau-gelap-hsl);
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            padding-top: 3rem;
+        }
+
+        .hero-text {
+            flex: 1;
+            background-color: var(--bg-light-hsl);
+            padding: 2rem;
+            border-radius: 12px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            color: var(--hijau-gelap-hsl);
+            margin-bottom: 1rem;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px var(--shadow-rgb);
+        }
+
+        .produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+        }
+
+        .isi {
+            background-color: var(--card-bg-hex);
+            border: 1px solid var(--border-rgb);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px var(--shadow-rgb);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .isi:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow-rgb);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 1.2rem;
+        }
+
+        .product-tag {
+            display: inline-block;
+            background-color: var(--natural-hex);
+            color: var(--hijau-gelap-hsl);
+            font-size: 0.75rem;
+            font-weight: bold;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .product-info h3 {
+            color: var(--hijau-gelap-hsl);
+            margin-bottom: 0.4rem;
+            font-size: 1.2rem;
+        }
+
+        .product-info p {
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .keunggulan {
+            background-color: var(--bg-light-hsl);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-rgb);
+            transition: transform 0.3s;
+        }
+
+        .keunggulan:hover {
+            transform: translateY(-5px);
+        }
+
+        .keunggulan h3 {
+            color: var(--hijau-hsl);
+            margin-bottom: 0.5rem;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-bg-hex);
+            box-shadow: 0 4px 12px var(--shadow-rgb);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1rem 1.5rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--hijau-hsl);
+            color: white; 
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--bg-light-hsl);
+        }
+
+        tr:hover {
+            background-color: rgb(232, 245, 233);
+        }
+
+        .form-hubungi {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--bg-light-hsl);
+            padding: 2rem;
+            border-radius: 10px;
+            border: 1px solid var(--border-rgb);
+        }
+
+        .hubungi {
+            margin-bottom: 1.2rem;
+        }
+
+        .hubungi label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .hubungi input, 
+        .hubungi select, 
+        .hubungi textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .btn-submit {
+            background-color: var(--hijau-hsl);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--hijau-gelap-hsl);
+        }
+
+        footer {
+            background-color: var(--hijau-gelap-hsl); 
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .media-sosial {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .media-sosial a {
+            color: var(--natural-hex);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .media-sosial a:hover {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 2.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo-container">
+                <svg class="logo-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="50" fill="#2e7d32"/>
+                    <path d="M50 20C35 40 25 55 25 70C25 83.8 36.2 90 50 90C63.8 90 75 83.8 75 70C75 55 65 40 50 20Z" fill="#81c784"/>
+                </svg>
+                HydroVegan
+            </a>
+            <ul class="nav-links">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#produk">Hasil Sayuran</a></li>
+                <li><a href="#keunggulan">Keunggulan</a></li>
+                <li><a href="#paket">Paket Franchise</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Pertanian Hidroponik Organik Masa Depan</h1>
+                <p>Menyediakan sayuran segar, 100% bebas bahan kimia sintetik, dibudidayakan secara ramah lingkungan dengan teknologi presisi tinggi.</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAumo6pSNjljV1l-BfsBoFx76TO04mNfYfHo3dzurlPQ&s=10" alt="Kebun Hidroponik HydroVegan">
+            </div>
+        </section>
+
+        <section id="tentang">
+            <h2 class="section-title">Tentang HydroVegan</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+                HydroVegan adalah perusahaan agrotech terdepan yang berfokus pada budidaya sayuran organik menggunakan sistem hidroponik modern. Kami berkomitmen untuk mendistribusikan pangan sehat tanpa pestisida kimia serta menyediakan kemitraan bisnis hidroponik yang berkelanjutan di seluruh Indonesia.
+            </p>
+        </section>
+
+        <section id="produk">
+            <h2 class="section-title">Hasil Sayuran Unggulan Kami</h2>
+            <div class="produk">
+                <div class="isi">
+                    <img src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=500&q=80" alt="Selada Romaine" class="product-img">
+                    <div class="product-info">
+                        <span class="product-tag">Best Seller</span>
+                        <h3>Selada Romaine</h3>
+                        <p>Tekstur renyah dan kadar air tinggi. Bebas pahit karena nutrisi hidroponik terkontrol sempurna, sangat cocok untuk bahan salad.</p>
+                    </div>
+                </div>
+
+                <div class="isi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCs4CeiVaXRU9tkdK3KKYKQsOy8sM-VBx2yINNSAv5aQ&s=10" alt="Kol Ungu" class="product-img">
+                    <div class="product-info">
+                        <span class="product-tag">Superfood</span>
+                        <h3>Kol Ungu Organik</h3>
+                        <p>Kol Ungu Organik kami kaya akan antioksidan dan vitamin C. Ditanam dalam lingkungan steril bebas hama tanpa pestisida kimia.</p>
+                    </div>
+                </div>
+
+                <div class="isi">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80" alt="Pakcoy Merah" class="product-img">
+                    <div class="product-info">
+                        <span class="product-tag">Varian Unik</span>
+                        <h3>Pakcoy Merah & Hijau</h3>
+                        <p>Daun tebal dengan rasa manis alami. Menjadi pilihan utama restoran sehat dan kebutuhan tumisan harian.</p>
+                    </div>
+                </div>
+
+                <div class="isi">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSipt60dluoHmXaUn08415WtqyWvhu14gvAYCopZgsknA&s=10" alt="Bayam Jepang" class="product-img">
+                    <div class="product-info">
+                        <span class="product-tag">Kaya Zat Besi</span>
+                        <h3>Bayam Jepang (Horenso)</h3>
+                        <p>Daun lembut bercita rasa gurih alami. Dipanen presisi saat tingkat kematangan optimum untuk mempertahankan kadar gizi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="keunggulan">
+            <h2 class="section-title">Keunggulan Kami</h2>
+            <div class="features-grid">
+                <div class="keunggulan">
+                    <h3>100% Bebas Kimia</h3>
+                    <p>Menggunakan nutrisi organik pilihan tanpa pestisida atau insektisida kimia berbahaya.</p>
+                </div>
+                <div class="keunggulan">
+                    <h3>Hemat Air 90%</h3>
+                    <p>Sistem sirkulasi air tertutup yang sangat efisien dibanding metode pertanian tanah konvensional.</p>
+                </div>
+                <div class="keunggulan">
+                    <h3>Teknologi IoT Presisi</h3>
+                    <p>Monitoring pH, nutrisi, dan suhu air secara otomatis menggunakan sensor berbasis IoT.</p>
+                </div>
+                <div class="keunggulan">
+                    <h3>Hasil Panen Segar</h3>
+                    <p>Rantai pasok singkat memastikan sayuran diterima konsumen dalam kondisi optimum.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="paket">
+            <h2 class="section-title">Paket Kemitraan Franchise</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Paket</th>
+                            <th>Fasilitas & Layanan Included</th>
+                            <th>Harga (IDR)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Basic Partner</strong></td>
+                            <td>Hak Franchise + Pelatihan Budi Daya Intensif</td>
+                            <td>Rp 12.500.000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pro System</strong></td>
+                            <td>Hak Franchise + Pelatihan + Perlengkapan Instalasi Hidroponik Complete</td>
+                            <td>Rp 18.000.000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Enterprise Business</strong></td>
+                            <td>Hak Franchise + Perlengkapan Complete + Penyiapan & Pelatihan Karyawan</td>
+                            <td>Rp 20.000.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="kontak">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <form class="form-hubungi" action="#" method="post">
+                <div class="hubungi">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="hubungi">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+                <div class="hubungi">
+                    <label for="paket-pilihan">Pilihan Paket Franchise</label>
+                    <select id="paket-pilihan" name="paket_pilihan">
+                        <option value="basic">Franchise + Pelatihan (Rp 12.5jt)</option>
+                        <option value="pro">Franchise + Pelatihan + Perlengkapan (Rp 18jt)</option>
+                        <option value="enterprise">Franchise + Perlengkapan + Karyawan (Rp 20jt)</option>
+                        <option value="other">Konsultasi Lainnya</option>
+                    </select>
+                </div>
+                <div class="hubungi">
+                    <label for="pesan">Pesan / Pertanyaan</label>
+                    <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit" >Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HydroVegan Technology. All Rights Reserved.</p>
+        <div class="media-sosial">
+            <a href="https://www.instagram.com/tmaaawirr?igsi=NW5iaTFucmM3eWc1" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.linkedin.com/in/wiratama-winasis-6a8b7a331?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://wa.me/6281293347434" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+    </footer>
+
+</body>
+</html>

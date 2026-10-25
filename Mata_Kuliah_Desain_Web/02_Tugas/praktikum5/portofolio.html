@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website - Alex Morgan</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts (Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="portofolio.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Alex Morgan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-collapse nav-nav ms-auto mb-2 mb-lg-0 navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7 text-center text-lg-start hero-content fade-in">
+          <h1>Hi, I'm Alex Morgan</h1>
+          <h3>Web Developer & UI/UX Designer</h3>
+          <p>I create beautiful, modern, and responsive websites for clients worldwide.</p>
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+        </div>
+        <div class="col-lg-5 text-center mt-5 mt-lg-0">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="Alex Morgan" class="img-fluid profile-img">
+        </div>
+      </div>
+    </div>
+    <!-- Hero SVG Wave -->
+    <svg class="hero-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#f4f7f6" fill-opacity="1" d="M0,192L48,181.3C96,171,192,150,288,160C384,171,480,213,576,213.3C672,213,768,171,864,165.3C960,160,1056,192,1152,197.3C1248,203,1344,181,1392,170.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+    </svg>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>About Me</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-5 mb-4 mb-lg-0">
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500" alt="About Me" class="img-fluid rounded">
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <h3>Creative Developer with Passion for Design</h3>
+          <p class="mt-3">I am a passionate web developer dedicated to building clean, accessible, and user-friendly web applications.</p>
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <div class="about-content">
+                <i class="fas fa-paint-brush"></i>
+                <h5 class="mt-2">UI/UX Design</h5>
+                <p>Creating engaging interfaces that resonate with users.</p>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="about-content">
+                <i class="fas fa-code"></i>
+                <h5 class="mt-2">Web Development</h5>
+                <p>Building responsive, fast, and scalable applications.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section-padding bg-light" id="services">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>Services</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Web Development</h3>
+            <p>Building custom, robust, and scalable modern web applications.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-wrench"></i>
+            <h3>Web Maintenance</h3>
+            <p>Keeping your applications secure, updated, and bug-free.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>E-Commerce</h3>
+            <p>Developing seamless online shopping experiences for clients.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-search"></i>
+            <h3>SEO Optimization</h3>
+            <p>Improving search engine rankings and increasing organic traffic.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-palette"></i>
+            <h3>UI/UX Design</h3>
+            <p>Crafting intuitive designs for better user engagement.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="service-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Mobile Responsive</h3>
+            <p>Ensuring site adaptability across all mobile devices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="section-padding" id="portfolio">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>My Portfolio</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12 text-center portfolio-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+          <button class="filter-btn" data-filter="business">Business</button>
+          <button class="filter-btn" data-filter="health">Health</button>
+          <button class="filter-btn" data-filter="realestate">Real Estate</button>
+        </div>
+      </div>
+      <div class="row g-4 portfolio-items mt-2">
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce">
+          <div class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" class="portfolio-img" alt="E-Commerce Store">
+            <div class="portfolio-overlay">
+              <h4>E-Commerce App</h4>
+              <p>Digital Storefront Solution</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="business">
+          <div class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500" class="portfolio-img" alt="Corporate Site">
+            <div class="portfolio-overlay">
+              <h4>Agency Website</h4>
+              <p>Corporate Branding Platform</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="health">
+          <div class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500" class="portfolio-img" alt="Health App">
+            <div class="portfolio-overlay">
+              <h4>Health & Wellness</h4>
+              <p>Medical Portal System</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="realestate">
+          <div class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500" class="portfolio-img" alt="Real Estate">
+            <div class="portfolio-overlay">
+              <h4>Real Estate Portal</h4>
+              <p>Property Listing Platform</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section-padding bg-light" id="skills">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>My Skills</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>HTML / CSS</h5>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%;"></div>
+            </div>
+          </div>
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>JavaScript</h5>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>UI/UX Design</h5>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>React.js</h5>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>Node.js</h5>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-item mb-4">
+            <div class="skill-info">
+              <h5>Laravel</h5>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section-padding" id="testimonials">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>What My Clients Say</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Client" class="testimonial-img">
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="mt-3">"Alex delivered an outstanding website. Very responsive and highly skilled developer."</p>
+            <h5 class="mt-3 mb-0">Sarah Johnson</h5>
+            <small class="text-muted">Marketing Director, Tech Corp</small>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Client" class="testimonial-img">
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="mt-3">"Great communication and top-tier code quality. Highly recommend working with him."</p>
+            <h5 class="mt-3 mb-0">Michael Brown</h5>
+            <small class="text-muted">Founder, StartUp Inc</small>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200" alt="Client" class="testimonial-img">
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="mt-3">"Transformed our business vision into an exceptional web application effortlessly."</p>
+            <h5 class="mt-3 mb-0">Emily Davis</h5>
+            <small class="text-muted">Product Manager, Innovate Ltd</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-padding custom-contact" id="contact">
+    <!-- Contact SVG Wave Top -->
+    <svg class="contact-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,149.3C960,160,1056,160,1152,144C1248,128,1344,96,1392,80L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+    </svg>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title text-center text-white">
+            <h2 class="text-white">Contact Me</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-lg-6">
+          <form id="contactForm">
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Subject" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="contact-info">
+            <h3 class="mb-4">Contact Information</h3>
+            <div class="contact-detail">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h5>Location</h5>
+                <p>123 Creative Street, Tech City</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h5>Email</h5>
+                <p>alex@example.com</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h5>Phone</h5>
+                <p>+123 456 7890</p>
+              </div>
+            </div>
+            <div class="social-icons text-center mt-4">
+              <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 Alex Morgan. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#home" class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

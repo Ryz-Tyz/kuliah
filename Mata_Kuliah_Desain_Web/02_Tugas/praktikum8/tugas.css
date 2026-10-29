@@ -1,0 +1,64 @@
+:root {
+  --pens-blue: #003366;
+  --pens-yellow: #ffcc00;
+  --bg-light: #f8f9fa;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Custom Navbar Theme */
+.navbar-custom {
+  background-color: var(--pens-blue);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #ffffff;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: var(--pens-yellow);
+}
+
+/* Sidebar List Group Styling */
+.sidebar .list-group-item {
+  border: none;
+  border-bottom: 1px solid #e9ecef;
+  background-color: transparent;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.sidebar .list-group-item:hover,
+.sidebar .list-group-item.active {
+  background-color: var(--pens-blue);
+  color: #fff;
+  border-radius: 5px;
+}
+
+/* Custom Buttons */
+.btn-pens-yellow {
+  background-color: var(--pens-yellow);
+  color: var(--pens-blue);
+  font-weight: 600;
+  border: none;
+}
+
+.btn-pens-yellow:hover {
+  background-color: #e6b800;
+  color: var(--pens-blue);
+}
+
+.btn-outline-pens {
+  border-color: var(--pens-blue);
+  color: var(--pens-blue);
+}
+
+.btn-outline-pens:hover {
+  background-color: var(--pens-blue);
+  color: #fff;
+}

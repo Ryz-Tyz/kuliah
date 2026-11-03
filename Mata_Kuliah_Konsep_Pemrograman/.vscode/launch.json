@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "cwd": "/mnt/data_kuliah/01_Kuliah/Semester_01/Mata_Kuliah_Konsep_Pemrograman/02_Tugas/Praktikum19",
+      "program": "/mnt/data_kuliah/01_Kuliah/Semester_01/Mata_Kuliah_Konsep_Pemrograman/02_Tugas/Praktikum19/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

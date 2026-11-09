@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana Modern</title>
+    <style>
+        /* Menggunakan gambar sebagai background penuh pada body */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url('https://imgs.search.brave.com/Y0zUIkiwkmdf7ZLmLL6XM5Tnf4gxCDlZ9QyoBYbCgh0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzUwLzM1/LzYxLzUwMzU2MWEy/YmIxMzg5ZTMyNzI3/YWQwOGYzOTAyOGQ5/LmpwZw');
+            background-size: auto;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Menerapkan efek Glassmorphism agar kalkulator terlihat modern dan transparan */
+        .calculator { 
+            padding: 30px; 
+            border-radius: 16px; 
+            background: rgba(255, 255, 255, 0.85); 
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 320px; 
+            text-align: center;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            font-weight: 800;
+            font-size: 24px;
+        }
+
+        input[type="number"] { 
+            width: 100%; 
+            padding: 12px; 
+            margin-bottom: 15px; 
+            box-sizing: border-box; 
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="number"]:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .buttons { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 20px; 
+        }
+
+        .buttons button { 
+            width: 22%; 
+            padding: 12px; 
+            font-size: 20px; 
+            cursor: pointer; 
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .buttons button:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        .buttons button:active {
+            transform: translateY(1px);
+        }
+
+        .reset-btn { 
+            width: 100%; 
+            padding: 12px; 
+            background-color: #e74c3c; 
+            color: white; 
+            border: none; 
+            border-radius: 8px;
+            cursor: pointer; 
+            font-weight: bold; 
+            font-size: 16px;
+            transition: background-color 0.2s ease;
+        }
+
+        .reset-btn:hover {
+            background-color: #c0392b;
+        }
+
+        .result { 
+            margin-top: 20px; 
+            padding: 15px;
+            font-weight: bold; 
+            font-size: 18px; 
+            color: #2c3e50; 
+            background-color: rgba(52, 152, 219, 0.1);
+            border-radius: 8px;
+            border: 1px dashed #3498db;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator">
+        <h3>Kalkulator</h3>
+        
+        <input type="number" id="angka1" placeholder="Masukkan Angka 1">
+        <input type="number" id="angka2" placeholder="Masukkan Angka 2">
+        
+        <div class="buttons">
+            <button onclick="hitung('+')">+</button>
+            <button onclick="hitung('-')">-</button>
+            <button onclick="hitung('*')">&times;</button>
+            <button onclick="hitung('/')">&divide;</button>
+        </div>
+        
+        <button class="reset-btn" onclick="resetKalkulator()">Reset</button>
+        
+        <div class="result" id="hasil">Hasil: </div>
+    </div>
+
+    <script>
+        function hitung(operator) {
+            var input1 = document.getElementById('angka1').value;
+            var input2 = document.getElementById('angka2').value;
+            
+            var num1 = parseFloat(input1);
+            var num2 = parseFloat(input2);
+            var hasilAkhir = 0;
+
+            if (isNaN(num1) || isNaN(num2)) {
+                document.getElementById('hasil').innerHTML = "Hasil: Masukkan angka valid!";
+                return;
+            }
+
+            if (operator === '+') {
+                hasilAkhir = num1 + num2;
+            } else if (operator === '-') {
+                hasilAkhir = num1 - num2;
+            } else if (operator === '*') {
+                hasilAkhir = num1 * num2;
+            } else if (operator === '/') {
+                if (num2 === 0) {
+                    document.getElementById('hasil').innerHTML = "Hasil: Tidak bisa dibagi 0!";
+                    return;
+                }
+                hasilAkhir = num1 / num2;
+            }
+
+            document.getElementById('hasil').innerHTML = "Hasil: " + hasilAkhir;
+        }
+
+        function resetKalkulator() {
+            document.getElementById('angka1').value = "";
+            document.getElementById('angka2').value = "";
+            document.getElementById('hasil').innerHTML = "Hasil: ";
+        }
+    </script>
+</body>
+</html>

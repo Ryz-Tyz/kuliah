@@ -2,17 +2,32 @@
 #include <string.h>
 #define maks 20
 void balik(int n,int *data){
-    int tmp,j=0,i=n-1;
-    while (i>j)
+    for (int i = n-1; i >=0; i--)
     {
-        tmp = data[j];
-        data[j]=data[i];
-        data[i]=tmp;
-        i--;
-        j++;
+        printf("\t%d",data[i]);
     }
-    
-    
+}
+
+void genap(int n,int *data){
+    for (int i = 0; i < n; i++)
+    {
+        if (data[i] % 2 == 0)
+        {
+            printf("\t%d (index %d)",data[i],i);
+        }
+    }
+}
+
+void max(int n,int *data){
+    int max = data[0];
+    for (int i = 0; i < n; i++)
+    {
+        if (data[i] > max)
+        {
+            max = data[i];
+        }
+    }
+    printf("\t%d",max);
 }
 
 int main(){
@@ -26,11 +41,11 @@ int main(){
         printf("Data ke-%d :",i+1);
         scanf(" %d",&data[i]);
     }
-    balik(n,data);
     printf("urutan terbalik : ");
-    for (int i = 0; i < n; i++)
-    {
-        printf("\t%d",data[i]);
-    }
+    balik(n,data);
+    printf("\nBilangan genap : ");
+    genap(n,data);
+    printf("\nBilangan terbesar : ");
+    max(n,data);
     
 }

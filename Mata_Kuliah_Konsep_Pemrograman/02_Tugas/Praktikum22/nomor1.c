@@ -16,14 +16,15 @@ void no3()
     fgets(data, sizeof(data), stdin);
     printf("Jumlah karakter dari kalimat \"%s\"adalah : %d", data, strlen(data));
     int i = strlen(data)-1, j = 0;
-    while (j < i)
-    {
-        char tmp = data[j];
-        data[j] = data[i];
-        data[i] = tmp;
-        i--;
-        j++;
-    }
+    strrev(data);
+    // while (j < i)
+    // {
+    //     char tmp = data[j];
+    //     data[j] = data[i];
+    //     data[i] = tmp;
+    //     i--;
+    //     j++;
+    // }
     printf("karakter setelah dibalik : %s", data);
 }
 
@@ -39,5 +40,5 @@ void no4()
 
 int main()
 {
-    no4();
+    no3();
 }

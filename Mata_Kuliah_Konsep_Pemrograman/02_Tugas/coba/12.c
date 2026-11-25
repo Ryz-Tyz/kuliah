@@ -20,5 +20,4 @@ int main(){
 
         printf("Putaran ke-%d: %s\n", i, kata);
     }
-    
 }

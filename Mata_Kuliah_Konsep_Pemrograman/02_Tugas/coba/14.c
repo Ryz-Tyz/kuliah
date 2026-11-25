@@ -4,7 +4,7 @@
 
 int main(){
     char data[maks][maks];
-    int x,y;
+    int x,y,n;
 
     printf("Masukkan baris matriks : ");
     scanf("%d",&x);
@@ -21,6 +21,8 @@ int main(){
         }
         
     }
+
+    printf("Sebelum :\n");
     for (int i = 0; i < x; i++)
     {
         for (int j = 0; j < y; j++)
@@ -31,4 +33,49 @@ int main(){
         printf("\n");
     }
     
+    for (int i = 0; i < x; i++)
+    {
+        for (int j = 0; j < y; j++)
+        {
+            data[i][j]+=10;
+            
+        }
+        printf("\n");
+    }
+    
+    printf("Sesudah :\n");
+    for (int i = 0; i < x; i++)
+    {
+        for (int j = 0; j < y; j++)
+        {
+            printf(" %d",data[i][j]);
+            
+        }
+        printf("\n");
+    }
+
+    printf("Masukkan n :");
+    scanf("%d",&n);
+    for (int i = 0; i < x-1; i++)
+    {
+        for (int j = 0; j < y; j++)
+        {
+            int tmp=data[i][j];
+            data[i][j]=data[i+1][j];
+            data[i+1][j]=tmp;
+            
+        }
+    }
+
+    printf("Sesudah :\n");
+    for (int i = 0; i < x; i++)
+    {
+        for (int j = 0; j < y; j++)
+        {
+            printf(" %d",data[i][j]);
+            
+        }
+        printf("\n");
+    }
+
 }

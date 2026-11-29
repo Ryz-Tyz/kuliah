@@ -1,6 +1,4 @@
-/* E-Learning Prototype Custom Styles 
-   Based on Bootstrap v6.0 Alpha 1 Architecture 
-*/
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 body {
@@ -14,7 +12,7 @@ body {
     overflow: hidden;
 }
 
-/* Sidebar Styling */
+/* Sidebar */
 .sidebar {
     width: 260px;
     background-color: var(--bs-bg-1);
@@ -86,7 +84,7 @@ body {
     display: block;
 }
 
-/* Responsive Sidebar (< 992px) */
+/* Responsive Sidebar */
 @media (max-width: 991.98px) {
     .sidebar {
         position: fixed;
@@ -127,12 +125,12 @@ body {
     background-color: var(--bs-bg-body);
 }
 
-/* SPA Utility */
+
 .d-none { 
     display: none !important; 
 }
 
-/* Custom Internal Notifications */
+/* notifikasi */
 .custom-toast-container {
     position: fixed;
     top: 80px;
@@ -192,7 +190,7 @@ body {
     border: 0;
 }
 
-/* Native Dialog Polish */
+/* dialog */
 dialog.dialog {
     border: 1px solid var(--bs-border-color);
     border-radius: 0.5rem;

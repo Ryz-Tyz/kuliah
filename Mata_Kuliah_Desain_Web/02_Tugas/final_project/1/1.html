@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning SD Minimalis</title>
+    
+    <!-- ================= BOOTSTRAP FOUNDATION ================= -->
+    <!-- Menggunakan utility class modern yang kompatibel dengan standar Bootstrap terbaru -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- ================= CUSTOM CSS ================= -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>qqqq
+
+    <!-- ================= GLOBAL TOGGLE (DEMO PURPOSE) ================= -->
+    <div class="demo-toggle-bar d-flex justify-content-between align-items-center px-4 py-2 bg-dark text-white">
+        <span class="small">Mode Prototipe Tugas</span>
+        <button id="btnSwitchRole" class="btn btn-sm btn-outline-light">Ganti ke Tampilan Admin</button>
+    </div>
+    <!-- ================= END GLOBAL TOGGLE ================= -->
+
+
+    <!-- ============================================================ -->
+    <!--                       1. TAMPILAN USER (MOBILE)              -->
+    <!-- ============================================================ -->
+    <div id="userView" class="mobile-container mx-auto position-relative bg-beige vh-100 shadow-lg d-block">
+        
+        <!-- Header User -->
+        <header class="p-3 bg-white shadow-sm d-flex justify-content-between align-items-center">
+            <h5 class="m-0 text-accent fw-bold">E-SD</h5>
+            <span class="badge bg-danger">1 Notif</span>
+        </header>
+
+        <!-- Area Konten User -->
+        <main class="p-3 overflow-auto" style="height: calc(100vh - 120px);">
+            
+            <!-- Tab: Home -->
+            <div id="user-home" class="user-tab active-tab">
+                <h6 class="mb-3 text-dark">Halo, Budi (Kelas 4A)</h6>
+                <div class="card border-0 shadow-sm custom-card mb-3">
+                    <div class="card-body">
+                        <h6 class="card-title text-accent">🔔 Pengumuman Baru</h6>
+                        <p class="card-text small text-muted">Tugas Matematika Bab 1 harus dikumpulkan besok sebelum jam 12:00 siang.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Materi -->
+            <div id="user-materi" class="user-tab d-none">
+                <h6 class="mb-3 text-dark">Materi Terbaru</h6>
+                <div class="card border-0 shadow-sm custom-card mb-3">
+                    <div class="card-body p-2">
+                        <!-- Dummy YouTube Placeholder -->
+                        <div class="bg-secondary text-white d-flex justify-content-center align-items-center mb-2 rounded" style="height: 150px;">
+                            <span>Video Pembelajaran (YouTube)</span>
+                        </div>
+                        <h6 class="small fw-bold">Pecahan - Matematika</h6>
+                        <button class="btn btn-sm btn-accent w-100 mt-2">Unduh Ringkasan (PDF)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Tugas -->
+            <div id="user-tugas" class="user-tab d-none">
+                <h6 class="mb-3 text-dark">Kumpulkan Tugas</h6>
+                <div class="card border-0 shadow-sm custom-card">
+                    <div class="card-body">
+                        <form id="formUploadTugas">
+                            <label class="form-label small fw-bold">Tugas Matematika (Bab 1)</label>
+                            <p class="small text-muted mb-2">Kerjakan di buku tulis, foto, dan unggah ke sini.</p>
+                            <input type="file" class="form-control form-control-sm mb-2" required>
+                            <small class="text-danger d-block mb-3">* Maksimal ukuran file 20MB</small>
+                            <button type="submit" class="btn btn-accent w-100">Kirim Tugas</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Bottom Navigation User -->
+        <nav class="bottom-nav bg-white shadow-lg d-flex justify-content-around align-items-center py-2 position-absolute bottom-0 w-100">
+            <button class="btn nav-btn text-accent" onclick="switchUserTab('user-home')">Home</button>
+            <button class="btn nav-btn text-muted" onclick="switchUserTab('user-materi')">Materi</button>
+            <button class="btn nav-btn text-muted" onclick="switchUserTab('user-tugas')">Tugas</button>
+        </nav>
+    </div>
+    <!-- ================= END TAMPILAN USER ================= -->
+
+
+    <!-- ============================================================ -->
+    <!--                     2. TAMPILAN ADMIN (DESKTOP)              -->
+    <!-- ============================================================ -->
+    <div id="adminView" class="container-fluid vh-100 d-none bg-beige p-0">
+        <div class="d-flex h-100">
+            
+            <!-- Sidebar Admin -->
+            <aside class="bg-white shadow-sm" style="width: 250px;">
+                <div class="p-3 text-center border-bottom">
+                    <h5 class="text-accent fw-bold m-0">Admin E-SD</h5>
+                </div>
+                <ul class="nav flex-column p-2">
+                    <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#">🏠 Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="#">👥 Data Siswa & Kelas</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="#">🎥 Input Materi (YouTube)</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="#">📝 Tugas & Nilai</a></li>
+                </ul>
+            </aside>
+
+            <!-- Main Content Admin -->
+            <main class="flex-grow-1 p-4 overflow-auto">
+                <!-- Topbar -->
+                <div class="d-flex justify-content-between align-items-center mb-4 bg-white p-3 rounded shadow-sm custom-card">
+                    <input type="text" class="form-control w-25 border-0 bg-beige" placeholder="Cari data...">
+                    <div>
+                        <span class="me-3 fw-bold text-dark">Pak Guru Anton</span>
+                        <button class="btn btn-sm btn-outline-danger">Logout</button>
+                    </div>
+                </div>
+
+                <!-- Admin Dashboard Content -->
+                <h4 class="mb-4 text-dark">Manajemen Tugas & Nilai</h4>
+                
+                <div class="row g-4">
+                    <!-- Form Buat Tugas -->
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm custom-card">
+                            <div class="card-body">
+                                <h6 class="fw-bold mb-3 text-accent">Buat Tugas Baru</h6>
+                                <input type="text" class="form-control mb-2" placeholder="Judul Tugas (Contoh: MTK Bab 2)">
+                                <textarea class="form-control mb-2" rows="3" placeholder="Instruksi..."></textarea>
+                                <input type="text" class="form-control mb-3" placeholder="Link Video YouTube (Opsional)">
+                                <button class="btn btn-accent w-100">Simpan Publikasi</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tabel Data Tugas -->
+                    <div class="col-md-8">
+                        <div class="card border-0 shadow-sm custom-card">
+                            <div class="card-body">
+                                <h6 class="fw-bold mb-3 text-accent">Daftar Pengumpulan Tugas (Kelas 4A)</h6>
+                                <table class="table table-hover align-middle">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>No</th>
+                                            <th>Nama Siswa</th>
+                                            <th>Tugas</th>
+                                            <th>Status</th>
+                                            <th>Aksi</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td>Budi</td>
+                                            <td>MTK Bab 1</td>
+                                            <td><span class="badge bg-success">Terkumpul</span></td>
+                                            <td><button class="btn btn-sm btn-outline-success">Beri Nilai</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>Siti</td>
+                                            <td>MTK Bab 1</td>
+                                            <td><span class="badge bg-warning text-dark">Belum</span></td>
+                                            <td><button class="btn btn-sm btn-outline-secondary" disabled>Beri Nilai</button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+    <!-- ================= END TAMPILAN ADMIN ================= -->
+
+    <!-- ================= CUSTOM JS ================= -->
+    <script src="script.js"></script>
+</body>
+</html>

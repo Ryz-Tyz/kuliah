@@ -1,0 +1,72 @@
+/* E-Learning Prototype Custom Styles 
+   Base on Bootstrap v6.0 Alpha 1 Cheatsheet Architecture 
+*/
+
+body {
+    background-color: var(--bs-bg-1, #f8f9fa);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    min-height: 100vh;
+    width: 250px;
+    border-right: 1px solid var(--bs-border-color);
+    background-color: var(--bs-bg-body); /* Ubah baris ini dari #ffffff */
+    position: sticky;
+    top: 0;
+}
+
+.sidebar .nav-link {
+    color: var(--bs-fg-body);
+    padding: 0.75rem 1rem;
+    border-radius: 0.375rem;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(13, 110, 253, 0.05); /* very light primary */
+    color: #0d6efd;
+}
+
+.sidebar .nav-link.active {
+    background-color: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+/* Content Area */
+.content-area {
+    padding: 2.5rem;
+    min-height: 100vh;
+}
+
+/* SPA Utility */
+.hidden {
+    display: none !important;
+}
+
+/* Custom Internal Notifications (Isolated within system) */
+.custom-toast-container {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 1060;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Animation for Toast */
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.toast-animate {
+    animation: slideInRight 0.3s ease forwards;
+}

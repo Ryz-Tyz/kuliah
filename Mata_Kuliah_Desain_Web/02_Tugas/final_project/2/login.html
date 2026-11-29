@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - E-Learning SD Nusa Bangsa</title>
+    <!-- Bootstrap v6.0-alpha.1 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-1 d-flex align-items-center justify-content-center vh-100">
+    <div class="card p-5 shadow-sm" style="max-width: 420px; width: 100%">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">Masuk Portal</h3>
+        <p class="text-muted">SD Nusa Bangsa</p>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Nama Pengguna (NIS/NIP)</label>
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Contoh: 102401"
+          id="username"
+        />
+      </div>
+      <div class="mb-4">
+        <label class="form-label">Kata Sandi</label>
+        <input
+          type="password"
+          class="form-control"
+          placeholder="••••••••"
+          id="password"
+        />
+      </div>
+
+      <div class="d-flex flex-column gap-3">
+        <button
+          class="btn-solid theme-primary w-100"
+          onclick="handleLogin('user')"
+        >
+          Masuk sebagai Siswa
+        </button>
+        <button
+          class="btn-solid theme-secondary w-100"
+          onclick="handleLogin('admin')"
+        >
+          Masuk sebagai Guru
+        </button>
+      </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+/* ============================================================ */
+/*                      1. ROOT & COLOR PALETTE                 */
+/* ============================================================ */
+:root {
+    --color-beige: #FDFBF7;
+    --color-white: #FFFFFF;
+    --color-accent: #8B7355; /* Soft Brown */
+    --color-text-dark: #333333;
+}
+
+body {
+    background-color: #333; /* Background luar simulasi mobile */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color-text-dark);
+}
+
+/* ============================================================ */
+/*                      2. CUSTOM UTILITY CLASSES               */
+/* ============================================================ */
+.bg-beige {
+    background-color: var(--color-beige) !important;
+}
+
+.text-accent {
+    color: var(--color-accent) !important;
+}
+
+.btn-accent {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    border: none;
+}
+
+.btn-accent:hover {
+    background-color: #715d44; /* Darker brown for hover */
+    color: var(--color-white);
+}
+
+.custom-card {
+    border-radius: 12px;
+}
+
+/* ============================================================ */
+/*                      3. MOBILE USER VIEW (SIMULATION)        */
+/* ============================================================ */
+.mobile-container {
+    max-width: 420px; /* Lebar simulasi smartphone */
+    overflow: hidden;
+}
+
+.bottom-nav {
+    height: 60px;
+    z-index: 1000;
+}
+
+.nav-btn {
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.nav-btn.text-accent {
+    border-bottom: 2px solid var(--color-accent);
+    border-radius: 0;
+}
+
+/* ============================================================ */
+/*                      4. ADMIN DESKTOP VIEW                   */
+/* ============================================================ */
+aside {
+    border-right: 1px solid #eaeaea;
+}
+
+aside .nav-link:hover {
+    background-color: var(--color-beige);
+    border-radius: 6px;
+}

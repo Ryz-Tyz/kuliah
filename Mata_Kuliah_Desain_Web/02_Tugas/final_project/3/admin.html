@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - E-Learning SD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toast-container" class="custom-toast-container"></div>
+    
+    <div class="d-flex">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar p-3 d-flex flex-column">
+            <h5 class="fw-bold mb-4 text-accent text-center">Panel Guru (Admin)</h5>
+            <div class="d-flex flex-column gap-1">
+                <button class="nav-link active text-start" onclick="switchTab('dasbor')">Dasbor</button>
+                <button class="nav-link text-start" onclick="switchTab('manajemen-kelas')">Manajemen Kelas</button>
+                <button class="nav-link text-start" onclick="switchTab('manajemen-materi')">Distribusi Materi</button>
+                <button class="nav-link text-start" onclick="switchTab('manajemen-tugas')">Distribusi Tugas</button>
+                <button class="nav-link text-start" onclick="switchTab('penilaian')">Panel Penilaian</button>
+                <button class="nav-link text-start" onclick="switchTab('manajemen-forum')">Pantau Forum</button>
+            </div>
+            <div class="mt-auto">
+                <hr>
+                <a href="login.html" class="btn-solid theme-danger w-100 btn-sm text-center">Keluar</a>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area flex-grow-1 bg-1">
+            
+            <!-- Tab: Dasbor -->
+            <div id="dasbor" class="tab-pane">
+                <h3 class="fw-bold mb-4">Dasbor Utama</h3>
+                <div class="row g-4">
+                    <div class="col-12 md:col-4">
+                        <div class="card p-4 shadow-sm border-0 bg-primary text-white">
+                            <h6 class="mb-1 opacity-75">Total Siswa Aktif</h6>
+                            <h2 class="fw-bold mb-0">128</h2>
+                        </div>
+                    </div>
+                    <div class="col-12 md:col-4">
+                        <div class="card p-4 shadow-sm border-0 bg-accent text-white">
+                            <h6 class="mb-1 opacity-75">Tugas Menunggu Dinilai</h6>
+                            <h2 class="fw-bold mb-0">24</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tab: Manajemen Kelas -->
+            <div id="manajemen-kelas" class="tab-pane hidden">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h3 class="fw-bold mb-0">Manajemen Siswa & Kelas</h3>
+                    <button class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#dialogTambahSiswa">
+                        + Pendaftaran Akun Siswa Baru
+                    </button>
+                </div>
+                
+                <div class="card shadow-sm border-0 overflow-hidden">
+                    <table class="table mb-0">
+                        <thead class="bg-2">
+                            <tr>
+                                <th>NIS</th>
+                                <th>Nama Lengkap</th>
+                                <th>Alokasi Kelas</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>102401</td>
+                                <td>Wiratama Winasis</td>
+                                <td>6A</td>
+                                <td><span class="badge theme-success">Aktif</span></td>
+                                <td>
+                                    <button class="btn-subtle theme-info btn-sm">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>102402</td>
+                                <td>Siti Nurhaliza</td>
+                                <td>6B</td>
+                                <td><span class="badge theme-success">Aktif</span></td>
+                                <td>
+                                    <button class="btn-subtle theme-info btn-sm">Edit</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Tab: Manajemen Materi -->
+            <div id="manajemen-materi" class="tab-pane hidden">
+                <h3 class="fw-bold mb-4">Manajemen Materi Asinkron</h3>
+                <div class="card shadow-sm border-0 p-4">
+                    <h6 class="fw-bold mb-3 border-bottom pb-2">Form Distribusi Materi Baru</h6>
+                    <form class="upload-form row g-3">
+                        <div class="col-12 md:col-6">
+                            <label class="form-label">Judul Materi</label>
+                            <input type="text" class="form-control" placeholder="Contoh: Bab 3 - Tata Surya" required>
+                        </div>
+                        <div class="col-12 md:col-6">
+                            <label class="form-label">Kelas Tujuan</label>
+                            <select class="form-control" required>
+                                <option>Kelas 6A</option>
+                                <option>Kelas 6B</option>
+                                <option>Semua Kelas 6</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Tautkan Video YouTube (URL)</label>
+                            <input type="url" class="form-control" placeholder="https://www.youtube.com/watch?v=...">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Unggah File Pendukung (PDF/PPT/DOCX)</label>
+                            <input type="file" class="form-control" multiple>
+                        </div>
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn-solid theme-primary">Sebarkan Materi ke Kelas</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Tab: Manajemen Tugas -->
+            <div id="manajemen-tugas" class="tab-pane hidden">
+                <h3 class="fw-bold mb-4">Manajemen & Distribusi Tugas</h3>
+                <div class="card shadow-sm border-0 p-4">
+                    <form class="upload-form row g-3">
+                        <div class="col-12">
+                            <label class="form-label">Instruksi Tugas</label>
+                            <textarea class="form-control" rows="4" placeholder="Tulis instruksi lengkap di sini..." required></textarea>
+                        </div>
+                        <div class="col-12 md:col-4">
+                            <label class="form-label">Kelas Tujuan</label>
+                            <select class="form-control"><option>Kelas 6A</option></select>
+                        </div>
+                        <div class="col-12 md:col-4">
+                            <label class="form-label">Tenggat Waktu</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="col-12 md:col-4">
+                            <label class="form-label">File Panduan (Opsional)</label>
+                            <input type="file" class="form-control">
+                        </div>
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn-solid theme-accent">Tetapkan Tugas</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Tab: Panel Penilaian -->
+            <div id="penilaian" class="tab-pane hidden">
+                <h3 class="fw-bold mb-4">Dasbor Koreksi & Penilaian</h3>
+                <div class="card shadow-sm border-0 overflow-hidden">
+                    <div class="bg-2 p-3 border-bottom d-flex gap-3 align-items-center">
+                        <span class="fw-bold">Filter Tugas:</span>
+                        <select class="form-control form-control-sm w-auto"><option>Matematika: Pecahan</option></select>
+                    </div>
+                    <table class="table mb-0">
+                        <thead>
+                            <tr>
+                                <th>Nama Siswa</th>
+                                <th>Waktu Kumpul</th>
+                                <th>File Jawaban (Maks 20MB)</th>
+                                <th>Beri Skor</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Wiratama Winasis</td>
+                                <td>Tepat Waktu</td>
+                                <td>
+                                    <button class="btn-subtle theme-secondary btn-sm" onclick="showNotification('Preview', 'Membuka dokumen foto JPG (2MB)', 'info')">Lihat Jawaban.jpg</button>
+                                </td>
+                                <td style="width: 120px;">
+                                    <input type="number" class="form-control form-control-sm" placeholder="0-100" max="100" min="0">
+                                </td>
+                                <td>
+                                    <button class="btn-solid theme-success btn-sm" onclick="showNotification('Sukses', 'Nilai Wiratama berhasil disimpan dan dipublikasikan.', 'success')">Simpan Nilai</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Tab: Manajemen Forum -->
+            <div id="manajemen-forum" class="tab-pane hidden">
+                <h3 class="fw-bold mb-4">Pantau Alur Komunikasi Forum</h3>
+                <div class="card border-0 shadow-sm p-4">
+                    <div class="d-flex justify-content-between align-items-start border-bottom pb-3 mb-3">
+                        <div>
+                            <span class="badge theme-accent mb-2">Diskusi Kelas 6A</span>
+                            <h6 class="fw-bold mb-1">Bagaimana menyamakan penyebut pecahan?</h6>
+                            <p class="text-muted fs-sm mb-0">Ditanyakan oleh: Budi Pratama</p>
+                        </div>
+                        <button class="btn-subtle theme-danger btn-sm" onclick="showNotification('Dihapus', 'Topik/Pesan berhasil dihapus untuk menjaga ketertiban.', 'warning')">Hapus Pesan (Moderasi)</button>
+                    </div>
+                    <div class="ps-4 border-start border-2 border-secondary mb-3">
+                        <textarea class="form-control mb-2" rows="2" placeholder="Balas pertanyaan Budi sebagai Guru..."></textarea>
+                        <button class="btn-solid theme-primary btn-sm" onclick="showNotification('Terkirim', 'Balasan guru berhasil dikirim.', 'success')">Jawab Pertanyaan</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Dialog Native HTML5 (Bootstrap v6 styling) -->
+    <dialog class="dialog" id="dialogTambahSiswa">
+        <div class="dialog-header">
+            <h1 class="dialog-title fs-lg">Pendaftaran Akun Siswa</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+        </div>
+        <div class="dialog-body">
+            <div class="mb-3">
+                <label class="form-label">Nama Lengkap</label>
+                <input type="text" class="form-control" placeholder="Nama siswa baru">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">NIS (Digunakan untuk Login)</label>
+                <input type="text" class="form-control" placeholder="Nomor Induk">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Alokasi Kelas</label>
+                <select class="form-control">
+                    <option>Kelas 6A</option>
+                    <option>Kelas 6B</option>
+                </select>
+            </div>
+        </div>
+        <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Batal</button>
+            <button type="button" class="btn-solid theme-primary" data-bs-dismiss="dialog" onclick="showNotification('Sukses', 'Siswa berhasil ditambahkan ke database.', 'success')">Daftarkan Akun</button>
+        </div>
+    </dialog>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

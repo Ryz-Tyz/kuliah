@@ -6,7 +6,7 @@ const THEME_KEY = 'sd_nusantara_theme';
 //data awal
 const defaultDB = {
     siswa: [
-        { nis: '102401', nama: 'Ahmad Fauzi', status: 'Aktif' },
+        { nis: '123456', nama: 'Ahmad Fauzi', status: 'Aktif' },
         { nis: '102402', nama: 'Siti Aminah', status: 'Aktif' },
         { nis: '102403', nama: 'Budi Santoso', status: 'Aktif' }
     ],
@@ -50,7 +50,7 @@ const defaultDB = {
         {
             id: 'sub-1',
             tugasId: 'tgs-2',
-            nis: '102401',
+            nis: '123456',
             namaSiswa: 'Ahmad Fauzi',
             namaFile: 'ahmad_pecahan.pdf',
             waktu: '24 Nov 2026, 14:20',
@@ -109,7 +109,7 @@ function resetDatabaseDemo() {
 function getCurrentSiswa() {
     const saved = localStorage.getItem(USER_KEY);
     if (saved) return JSON.parse(saved);
-    return { nis: '102401', nama: 'Ahmad Fauzi' };
+    return { nis: '123456', nama: 'Ahmad Fauzi' };
 }
 
 //tema
@@ -205,10 +205,10 @@ function isiAkunDemo(role) {
     if (!userEl || !passEl) return;
 
     if (role === 'user') {
-        userEl.value = '102401';
+        userEl.value = '123456';
         passEl.value = 'siswa123';
     } else {
-        userEl.value = '19850412';
+        userEl.value = '654321';
         passEl.value = 'guru123';
     }
 }
@@ -221,6 +221,15 @@ function handleLogin(role) {
 
     if (!username || !password) {
         showNotification('Mohon isi Nama Pengguna dan Kata Sandi terlebih dahulu!', 'danger');
+        return;
+    }
+
+    const validDemo =
+        (role === 'user' && username === '123456' && password === 'siswa123') ||
+        (role === 'admin' && username === '654321' && password === 'guru123');
+
+    if (!validDemo) {
+        showNotification('Nama Pengguna atau Kata Sandi tidak valid!', 'danger');
         return;
     }
 

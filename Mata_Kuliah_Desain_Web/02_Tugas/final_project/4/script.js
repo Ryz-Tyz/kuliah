@@ -73,14 +73,14 @@ const defaultDB = {
             id: 'frm-1',
             pengirim: 'Ibu Ratna (Guru)',
             role: 'guru',
-            waktu: 'Hari ini, 08:00',
+            waktu: ' Hari ini, 08:00',
             pesan: 'Selamat pagi anak-anak. Apakah ada kesulitan saat mengerjakan tugas menggambar peta Pulau Jawa?'
         },
         {
             id: 'frm-2',
             pengirim: 'Siti Aminah',
             role: 'siswa',
-            waktu: 'Hari ini, 09:15',
+            waktu: ' Hari ini, 09:15',
             pesan: 'Bu, apakah ibu kotanya juga harus ditulis di peta?'
         }
     ]
@@ -921,7 +921,7 @@ function tambahKomentar(e, roleOrigin) {
 
     const db = getDB();
     const siswa = getCurrentSiswa();
-    const timeNow = 'Hari ini, ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    const timeNow = '  Hari ini, ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
     db.forum.push({
         id: 'frm-' + Date.now(),

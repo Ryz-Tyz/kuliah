@@ -36,14 +36,14 @@ const defaultDB = {
             mapel: 'IPS',
             judul: 'IPS: Peta Pulau Jawa',
             deadline: '2026-11-30T23:59',
-            instruksi: 'Gambarkan peta Pulau Jawa di buku gambar kalian. Warnai dan beri keterangan provinsi-provinsinya. Jika sudah selesai, fotolah hasil gambar kalian dan unggah di bawah ini.'
+            instruksi: 'Gambarkan peta Pulau Jawa di buku gambar kalian. Warnai dan beri keterangan provinsi-provinsinya. Jika sudah selesai, fotolah hasil gambar kalian dan upload di bawah ini.'
         },
         {
             id: 'tgs-2',
             mapel: 'Matematika',
             judul: 'Matematika: Latihan Pecahan',
             deadline: '2026-11-25T23:59',
-            instruksi: 'Kerjakan 10 soal latihan penyederhanaan pecahan pada halaman 42 buku paket, lalu unggah foto lembar jawabanmu.'
+            instruksi: 'Kerjakan 10 soal latihan penyederhanaan pecahan pada halaman 42 buku paket, lalu upload foto lembar jawabanmu.'
         }
     ],
     pengumpulan: [
@@ -425,7 +425,7 @@ function renderTugasSiswa(db, siswa) {
         let aksiArea = `
             <form onsubmit="kumpulkanTugas(event, '${tgs.id}')">
                 <div class="mb-3">
-                    <label class="form-label fw-bold">Unggah Jawaban (PDF / Gambar)</label>
+                    <label class="form-label fw-bold">Upload Jawaban (PDF / Gambar)</label>
                     <input type="file" class="form-control" accept=".pdf,image/png,image/jpeg" required>
                     <div class="form-text text-muted"><i class="bi bi-info-circle"></i> Maksimal ukuran file: 20MB.</div>
                 </div>
@@ -447,9 +447,9 @@ function renderTugasSiswa(db, siswa) {
                             <strong>File terkirim:</strong> ${sub.namaFile}
                             <div class="small text-muted">Dikumpulkan pada: ${sub.waktu}</div>
                         </div>
-                        ${sub.skor !== null ? `<span class="fw-bold text-success fs-5">Nilai: ${sub.skor}</span>` : ''}
-                    </div>
-                    ${sub.catatan ? `<hr class="my-2"><div class="small"><strong>Catatan Guru:</strong> ${sub.catatan}</div>` : ''}
+                        ${sub.catatan ? `<hr class="my-2"><div class="small"><strong>Catatan Guru:</strong> ${sub.catatan}</div>` : ''}
+                        </div>
+                        ${sub.skor !== null ? `<span class="fw-bold text-success fs-5 ms-auto text-end " style="padding: 10px;">Nilai: ${sub.skor}</span>` : ''}
                 </div>
             `;
         }

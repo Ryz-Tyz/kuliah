@@ -25,20 +25,20 @@
             <div class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-3" style="width: 56px; height: 56px;">
                 <i class="bi bi-mortarboard-fill fs-3"></i>
             </div>
-            <h3 class="fw-bold mb-1">Masuk Portal</h3>
+            <h3 class="fw-bold mb-1">Login</h3>
             <p class="text-muted mb-0">E-Learning SD Nusantara</p>
         </div>
 
         <form id="loginForm" onsubmit="return false;">
             <div class="mb-3">
-                <label class="form-label fw-bold" for="username">Nama Pengguna (NIS / NIP)</label>
+                <label class="form-label fw-bold" for="username">Username (NIS / NIP)</label>
                 <div class="input-group">
                     <span class="input-group-text"><i class="bi bi-person"></i></span>
-                    <input type="text" class="form-control" placeholder="Contoh: 102401" id="username" required />
+                    <input type="text" class="form-control" placeholder="Contoh: 123456" id="username" required />
                 </div>
             </div>
             <div class="mb-3">
-                <label class="form-label fw-bold" for="password">Kata Sandi</label>
+                <label class="form-label fw-bold" for="password">Password</label>
                 <div class="input-group">
                     <span class="input-group-text"><i class="bi bi-lock"></i></span>
                     <input type="password" class="form-control" placeholder="********" id="password" required />
@@ -47,7 +47,7 @@
 
             <!-- Isi Akun Demo -->
             <div class="d-flex justify-content-between align-items-center mb-4 small">
-                <span class="text-muted">Isi otomatis akun demo:</span>
+                <span class="text-muted">Isi otomatis :</span>
                 <div class="d-flex gap-2">
                     <button type="button" class="btn-subtle theme-primary btn-sm" onclick="isiAkunDemo('user')">Siswa</button>
                     <button type="button" class="btn-subtle theme-secondary btn-sm" onclick="isiAkunDemo('admin')">Guru</button>

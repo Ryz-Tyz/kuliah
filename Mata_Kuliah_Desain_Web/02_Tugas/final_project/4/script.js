@@ -71,7 +71,7 @@ const defaultDB = {
     forum: [
         {
             id: 'frm-1',
-            pengirim: 'Ibu Ratna (Guru)',
+            pengirim: 'Pak Tamatama (Guru)',
             role: 'guru',
             waktu: ' Hari ini, 08:00',
             pesan: 'Selamat pagi anak-anak. Apakah ada kesulitan saat mengerjakan tugas menggambar peta Pulau Jawa?'
@@ -925,7 +925,7 @@ function tambahKomentar(e, roleOrigin) {
 
     db.forum.push({
         id: 'frm-' + Date.now(),
-        pengirim: roleOrigin === 'siswa' ? siswa.nama : 'Ibu Ratna (Guru)',
+        pengirim: roleOrigin === 'siswa' ? siswa.nama : 'Pak Tamatama (Guru)',
         role: roleOrigin,
         waktu: timeNow,
         pesan: pesan

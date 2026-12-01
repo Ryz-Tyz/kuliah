@@ -320,7 +320,7 @@ function renderBerandaSiswa(db, siswa) {
                             <h6 class="card-title fw-bold mb-1">Nilai Tersedia: ${tgs.judul}</h6>
                             <p class="card-text text-muted mb-0 small">Skor kamu: <strong class="text-success">${sub.skor}</strong> | ${sub.catatan || 'Sudah dikoreksi guru'}</p>
                         </div>
-                        <button class="btn-subtle theme-success btn-sm" onclick="switchView('siswa-profil')">Lihat Rapor</button>
+                        <button class="btn-subtle theme-success btn-sm" onclick="switchView('siswa-profil')">Lihat Nilai</button>
                     </div>
                 </div>
             `;

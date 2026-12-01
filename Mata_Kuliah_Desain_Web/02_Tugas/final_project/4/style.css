@@ -98,7 +98,7 @@ body {
     }
 }
 
-/* Content Area */
+
 .content-area {
     flex: 1;
     display: flex;
@@ -171,7 +171,7 @@ body {
     word-wrap: break-word;
 }
 
-/* YouTube iframe aspect ratio fix */
+/* YouTube iframe aspect ratio fix banget */
 .ratio-16x9 {
     position: relative;
     width: 100%;

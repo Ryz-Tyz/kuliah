@@ -26,7 +26,7 @@ const defaultDB = {
             judul: 'Matematika: Operasi Hitung Campuran',
             deskripsi: 'Cara menyelesaikan operasi hitung yang menggabungkan penjumlahan, pengurangan, perkalian, dan pembagian.',
             ringkasan: 'Aturan pengerjaan operasi hitung campuran: (1) Kerjakan operasi di dalam tanda kurung terlebih dahulu, (2) Perkalian dan pembagian dikerjakan lebih dulu dari kiri ke kanan, (3) Penjumlahan dan pengurangan dikerjakan terakhir dari kiri ke kanan.',
-            youtube: 'https://www.youtube.com/embed/N0_TWQTrJ-k',
+            youtube: 'https://www.youtube.com/embed/4cBNmbDeRjA?si=v185OzhwqRkboHUc',
             file: 'modul_hitung_campuran.pdf'
         }
     ],
